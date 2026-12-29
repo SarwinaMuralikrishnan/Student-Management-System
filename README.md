@@ -57,13 +57,14 @@ cd Student-Management-System
 3. Compile the Java files:
 
 ```bash
-javac Student.java Main.java
+javac Student.java
+javac Main.java
 ```
 
 4. Run the application:
 
 ```bash
-java Main
+java Main.java
 ```
 
 ## Author
