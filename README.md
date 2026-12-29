@@ -15,6 +15,10 @@ The Student Record Management System is a console-based Java application develop
 - Java
 - Object-Oriented Programming (OOP)
 
+## Tools Used
+- Visual Studio Code
+- Java JDK
+
 ## Concepts Implemented
 - Classes and Objects
 - Constructors and Constructor Overloading
